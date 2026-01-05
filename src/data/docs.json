@@ -1,0 +1,282 @@
+{
+  "categories": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "Begin your journey with our platform",
+      "icon": "rocket",
+      "docs": [
+        {
+          "id": "introduction",
+          "title": "Introduction",
+          "slug": "getting-started/introduction",
+          "description": "Welcome to our documentation platform",
+          "lastUpdated": "2024-01-15",
+          "readingTime": 5,
+          "sections": [
+            {
+              "heading": "Welcome",
+              "body": "Welcome to our comprehensive documentation system. This platform is designed to help you understand and master our tools and services.",
+              "type": "paragraph"
+            },
+            {
+              "heading": "What You'll Learn",
+              "body": "In this documentation, you'll discover:\n\n- Core concepts and fundamentals\n- Step-by-step guides\n- Best practices and tips\n- Advanced techniques\n- Troubleshooting solutions",
+              "type": "list"
+            },
+            {
+              "heading": "Quick Start",
+              "body": "To get started quickly, follow these steps:",
+              "type": "paragraph"
+            },
+            {
+              "heading": "Installation",
+              "body": "```bash\nnpm install\nnpm run dev\n```",
+              "type": "code"
+            },
+            {
+              "heading": "Next Steps",
+              "body": "Once you've completed the introduction, explore our guides and tutorials to dive deeper into specific topics.",
+              "type": "tip"
+            }
+          ]
+        },
+        {
+          "id": "installation",
+          "title": "Installation Guide",
+          "slug": "getting-started/installation",
+          "description": "Learn how to install and set up the platform",
+          "lastUpdated": "2024-01-14",
+          "readingTime": 8,
+          "sections": [
+            {
+              "heading": "Prerequisites",
+              "body": "Before installing, make sure you have:\n\n- Node.js 18+ installed\n- npm or yarn package manager\n- A code editor",
+              "type": "list"
+            },
+            {
+              "heading": "Installation Steps",
+              "body": "Follow these steps to install:",
+              "type": "paragraph"
+            },
+            {
+              "heading": "Step 1: Clone Repository",
+              "body": "```bash\ngit clone https://github.com/example/repo.git\ncd repo\n```",
+              "type": "code"
+            },
+            {
+              "heading": "Step 2: Install Dependencies",
+              "body": "```bash\nnpm install\n```",
+              "type": "code"
+            },
+            {
+              "heading": "Step 3: Configure",
+              "body": "Create a `.env` file and configure your settings.",
+              "type": "paragraph"
+            },
+            {
+              "heading": "Important Note",
+              "body": "Make sure to set up your environment variables before running the application.",
+              "type": "warning"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "title": "Features",
+      "description": "Explore all available features",
+      "icon": "sparkles",
+      "docs": [
+        {
+          "id": "core-features",
+          "title": "Core Features",
+          "slug": "features/core-features",
+          "description": "Discover the main features of our platform",
+          "lastUpdated": "2024-01-13",
+          "readingTime": 10,
+          "sections": [
+            {
+              "heading": "Feature Overview",
+              "body": "Our platform offers a comprehensive set of features designed to enhance your productivity and workflow.",
+              "type": "paragraph"
+            },
+            {
+              "heading": "Key Features",
+              "body": "1. **Real-time Collaboration** - Work together seamlessly\n2. **Advanced Search** - Find what you need instantly\n3. **Customizable Themes** - Personalize your experience\n4. **Export Options** - Take your data anywhere\n5. **API Integration** - Connect with other tools",
+              "type": "list"
+            },
+            {
+              "heading": "Example Usage",
+              "body": "```javascript\nconst feature = new Feature({\n  name: 'example',\n  enabled: true\n});\n```",
+              "type": "code"
+            },
+            {
+              "heading": "Pro Tip",
+              "body": "Enable keyboard shortcuts for faster navigation through the interface.",
+              "type": "tip"
+            }
+          ]
+        },
+        {
+          "id": "advanced-features",
+          "title": "Advanced Features",
+          "slug": "features/advanced-features",
+          "description": "Learn about advanced capabilities",
+          "lastUpdated": "2024-01-12",
+          "readingTime": 15,
+          "sections": [
+            {
+              "heading": "Advanced Capabilities",
+              "body": "For power users, we offer advanced features that provide deeper customization and control.",
+              "type": "paragraph"
+            },
+            {
+              "heading": "Custom Scripts",
+              "body": "You can create custom scripts to automate workflows:",
+              "type": "paragraph"
+            },
+            {
+              "heading": "Script Example",
+              "body": "```javascript\nfunction automateTask() {\n  // Your automation logic here\n  return result;\n}\n```",
+              "type": "code"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "api",
+      "title": "API Reference",
+      "description": "Complete API documentation",
+      "icon": "code",
+      "docs": [
+        {
+          "id": "api-overview",
+          "title": "API Overview",
+          "slug": "api/api-overview",
+          "description": "Introduction to our API",
+          "lastUpdated": "2024-01-11",
+          "readingTime": 12,
+          "sections": [
+            {
+              "heading": "API Introduction",
+              "body": "Our RESTful API allows you to integrate our platform with your applications.",
+              "type": "paragraph"
+            },
+            {
+              "heading": "Authentication",
+              "body": "All API requests require authentication using API keys:",
+              "type": "paragraph"
+            },
+            {
+              "heading": "API Key Example",
+              "body": "```bash\ncurl -H \"Authorization: Bearer YOUR_API_KEY\" \\\n  https://api.example.com/v1/endpoint\n```",
+              "type": "code"
+            },
+            {
+              "heading": "Rate Limits",
+              "body": "API requests are rate-limited to ensure fair usage. Check response headers for current limits.",
+              "type": "warning"
+            }
+          ]
+        },
+        {
+          "id": "endpoints",
+          "title": "API Endpoints",
+          "slug": "api/endpoints",
+          "description": "Complete list of API endpoints",
+          "lastUpdated": "2024-01-10",
+          "readingTime": 20,
+          "sections": [
+            {
+              "heading": "Available Endpoints",
+              "body": "Our API provides endpoints for:\n\n- User management\n- Data retrieval\n- Content creation\n- Analytics",
+              "type": "list"
+            },
+            {
+              "heading": "GET Request Example",
+              "body": "```javascript\nfetch('https://api.example.com/v1/users', {\n  method: 'GET',\n  headers: {\n    'Authorization': 'Bearer YOUR_API_KEY'\n  }\n})\n.then(response => response.json())\n.then(data => console.log(data));\n```",
+              "type": "code"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guides",
+      "title": "Guides & Tutorials",
+      "description": "Step-by-step guides and tutorials",
+      "icon": "book",
+      "docs": [
+        {
+          "id": "first-steps",
+          "title": "Your First Steps",
+          "slug": "guides/first-steps",
+          "description": "A beginner-friendly tutorial",
+          "lastUpdated": "2024-01-09",
+          "readingTime": 7,
+          "sections": [
+            {
+              "heading": "Tutorial Overview",
+              "body": "This tutorial will walk you through creating your first project.",
+              "type": "paragraph"
+            },
+            {
+              "heading": "Step-by-Step Guide",
+              "body": "Follow these steps:\n\n1. Create a new project\n2. Configure settings\n3. Add your first item\n4. Customize appearance\n5. Publish your work",
+              "type": "list"
+            },
+            {
+              "heading": "Helpful Tip",
+              "body": "Take your time with each step. You can always come back to review previous sections.",
+              "type": "tip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "FAQ",
+      "description": "Frequently asked questions",
+      "icon": "help-circle",
+      "docs": [
+        {
+          "id": "common-questions",
+          "title": "Common Questions",
+          "slug": "faq/common-questions",
+          "description": "Answers to frequently asked questions",
+          "lastUpdated": "2024-01-08",
+          "readingTime": 6,
+          "sections": [
+            {
+              "heading": "Frequently Asked Questions",
+              "body": "Here are answers to the most common questions:",
+              "type": "paragraph"
+            },
+            {
+              "heading": "How do I get started?",
+              "body": "Start by reading our Introduction guide in the Getting Started section.",
+              "type": "paragraph"
+            },
+            {
+              "heading": "Is there a free trial?",
+              "body": "Yes, we offer a 14-day free trial with full access to all features.",
+              "type": "paragraph"
+            },
+            {
+              "heading": "Can I export my data?",
+              "body": "Absolutely! You can export your data in multiple formats including JSON, CSV, and PDF.",
+              "type": "paragraph"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+
+
